@@ -3,8 +3,8 @@
   "language": "it",
   "product": "menu-studio-live",
   "appVersion": 1287,
-  "version": "1.3.1",
-  "revision": 2,
+  "version": "1.3.2",
+  "revision": 3,
   "cards": [
     {
       "id": "MSL-01",
@@ -18,7 +18,12 @@
       "q": "Posso usare telefono, PC e Mac contemporaneamente?",
       "a": "Sì, il gestore può iniziare con un Android e aggiungere postazioni sulla stessa rete Wi-Fi locale. Windows e Mac aprono la Home del locale nel browser: non serve installare un APK sul computer. Il telefono del gestore deve restare attivo. Il limite massimo di dispositivi e la riconnessione automatica dipendono dal collaudo della versione.",
       "offlineAllowed": true,
-      "aliases": []
+      "aliases": [
+        "Posso usare più dispositivi insieme",
+        "Posso usare telefono e computer insieme",
+        "Si può lavorare su Android e PC allo stesso tempo",
+        "Posso usare il Mac mentre il telefono è attivo"
+      ]
     },
     {
       "id": "MSL-02",
@@ -29,10 +34,15 @@
         "kitchen",
         "cash"
       ],
-      "q": "Come collego un PC o Mac? Dove trovo la password?",
-      "a": "Collega il computer alla rete locale del telefono del gestore. Apri nel browser l’indirizzo mostrato sul telefono e inserisci la password Home fornita nella configurazione. Non confonderla con quella Wi-Fi. Nel percorso documentato, Impostazioni del locale, Dispositivi e collaboratori, Trasferisci app, Computer. Dalla Home scegli la postazione e, se disponibile, salva il collegamento sulla Scrivania. I nomi dei pulsanti possono variare. Non comunicare password.",
-      "offlineAllowed": false,
-      "aliases": []
+      "q": "Come collego un PC o un Mac al locale?",
+      "a": "Sul telefono del gestore apri Impostazioni del locale → Dispositivi e collaboratori → Trasferisci app → Computer. Collega il computer alla stessa rete locale, apri nel browser l’indirizzo mostrato sul telefono e segui le indicazioni della Home. Tieni acceso il telefono del gestore. Non condividere credenziali.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Come posso collegare il computer",
+        "Come si collega un PC al locale",
+        "Come apro la Home del locale sul Mac",
+        "Come collego il PC alla rete del locale"
+      ]
     },
     {
       "id": "MSL-03",
@@ -50,7 +60,11 @@
         "come funziona local zero",
         "posso lavorare senza internet",
         "Funziona senza Internet",
-        "Posso usare il Wi-Fi del ristorante senza Internet"
+        "Posso usare il Wi-Fi del ristorante senza Internet",
+        "Come posso lavorare senza Internet",
+        "Local Zero funziona senza Internet",
+        "Come uso Local Zero sulla rete Wi-Fi",
+        "Si può usare l’app senza connessione Internet"
       ]
     },
     {
@@ -69,7 +83,11 @@
         "come invio una comanda",
         "Come prendo una comanda",
         "Come si fa la prima comanda",
-        "Come mando un ordine in cucina"
+        "Come mando un ordine in cucina",
+        "Come posso prendere una comanda",
+        "Come si inserisce un ordine",
+        "Come faccio a mandare la comanda in cucina",
+        "Come registro la prima comanda"
       ]
     },
     {
@@ -81,7 +99,12 @@
       "q": "Come segnalo allergie e richieste speciali?",
       "a": "Scrivi la richiesta nelle note del piatto, verifica che sia visibile in Cucina e confermala con il personale. Non usare l’app come garanzia di assenza di allergeni o contaminazioni.",
       "offlineAllowed": true,
-      "aliases": []
+      "aliases": [
+        "Come posso indicare gli allergeni nella comanda",
+        "Come scrivo una nota per la cucina",
+        "Dove inserisco una richiesta speciale",
+        "Come segnalo un’allergia al cameriere"
+      ]
     },
     {
       "id": "MSL-06",
@@ -95,7 +118,11 @@
         "come divido il conto",
         "come posso dividere il conto",
         "Come si divide il conto",
-        "Come separo il conto per persona"
+        "Come separo il conto per persona",
+        "Come posso dividere il conto tra più persone",
+        "Come faccio a separare il conto",
+        "Posso fare conti separati",
+        "Dove trovo il riepilogo per persona"
       ]
     },
     {
@@ -111,7 +138,11 @@
       "offlineAllowed": true,
       "aliases": [
         "Come preparo il QR del menù",
-        "Come faccio il QR del menù"
+        "Come faccio il QR del menù",
+        "Come posso creare il QR del menù",
+        "Come pubblico il menù con un QR",
+        "Come faccio a far vedere il menù con il QR",
+        "Il cliente può leggere il menù con il QR"
       ]
     },
     {
@@ -123,7 +154,12 @@
       "q": "Devo installare la stessa app anche sul computer?",
       "a": "No: l’APK è per Android. Su Windows e Mac usa la Home del locale nel browser collegato alla rete locale del telefono del gestore. Il pacchetto web tecnico non è un installatore per Windows o Mac.",
       "offlineAllowed": true,
-      "aliases": []
+      "aliases": [
+        "Devo scaricare un programma sul PC",
+        "Serve installare qualcosa sul Mac",
+        "Serve un APK sul computer",
+        "Posso usare l’app dal browser del computer"
+      ]
     },
     {
       "id": "MSL-09",
@@ -131,10 +167,15 @@
         "home",
         "settings"
       ],
-      "q": "Come cambio telefono senza perdere il lavoro?",
-      "a": "Conserva l’archivio sul vecchio dispositivo. Prima di cancellare o disinstallare l’app, chiedi all’assistenza il percorso di trasferimento adatto alla tua versione. Non inviare PIN o credenziali.",
-      "offlineAllowed": false,
-      "aliases": []
+      "q": "Come preparo il passaggio a un nuovo telefono?",
+      "a": "Prima di cambiare telefono, verifica un backup completo e prepara il file di recupero su USB o SD separata, dalla sezione Backup. Non disinstallare l’app dal vecchio telefono. Usa il ripristino sul nuovo telefono e controlla menù e archivi prima di abbandonare il vecchio dispositivo. Il backup non trasferisce automaticamente la licenza.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Come posso trasferire il lavoro su un telefono nuovo",
+        "Come preparo il passaggio a un altro telefono",
+        "Come si fa il cambio del telefono del gestore",
+        "Come preparo un nuovo telefono mantenendo il locale"
+      ]
     },
     {
       "id": "MSL-11",
@@ -148,7 +189,11 @@
       "offlineAllowed": true,
       "aliases": [
         "Dove trovo lo storico",
-        "Dove vedo gli incassi passati"
+        "Dove vedo gli incassi passati",
+        "Come posso vedere lo storico",
+        "Dove trovo i dati dei giorni scorsi",
+        "Come consulto il riepilogo di un mese",
+        "Come consulto gli incassi di ieri"
       ]
     },
     {
@@ -184,7 +229,11 @@
         "Come creare un nuovo menu",
         "Nuovo menu",
         "Aggiungere un piatto",
-        "Posso creare un nuovo menu"
+        "Posso creare un nuovo menu",
+        "Come posso creare un nuovo menù",
+        "Come posso fare un menù nuovo",
+        "Come faccio a creare il mio primo menu",
+        "Come posso aggiungere un piatto al menù"
       ]
     },
     {
@@ -199,7 +248,12 @@
       "q": "Come aggiungo un secondo Android?",
       "a": "Nel percorso documentato, sul gestore apri Impostazioni del locale, Dispositivi e collaboratori, Trasferisci app; scegli la mansione. Segui le indicazioni LOCAL ZERO per rete e invito. Installa il pacchetto proveniente dal gestore, verifica locale e mansione e prova una comanda prima del servizio. La modalità di trasferimento dipende dalla versione.",
       "offlineAllowed": true,
-      "aliases": []
+      "aliases": [
+        "Come posso aggiungere un secondo telefono",
+        "Come collego un altro Android al locale",
+        "Come aggiungo una postazione Android",
+        "Come collego un telefono del personale"
+      ]
     },
     {
       "id": "MSL-14",
@@ -208,10 +262,15 @@
         "kitchen",
         "cash"
       ],
-      "q": "La comanda non è confermata: devo reinviarla?",
-      "a": "No, prima controlla l’ordine originale, la rete e che Cucina e Cassa siano attive. Nella vista che offre Sollecita ricezione, quel comando richiede una nuova conferma dello stesso ordine senza duplicarlo. La spunta verde indica conferma della postazione, non consegna del piatto.",
-      "offlineAllowed": false,
-      "aliases": []
+      "q": "Come verifico che la comanda sia arrivata in cucina?",
+      "a": "Controlla sulla postazione Cucina se la comanda è visibile e, sul telefono del cameriere, se l’app mostra la conferma. Se non hai conferma, verifica con la cucina prima di riprovare, per evitare una doppia comanda.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Come controllo che la comanda sia arrivata",
+        "Dove vedo se la cucina ha ricevuto la comanda",
+        "Come verifico lo stato di invio della comanda",
+        "Posso controllare se la comanda è stata ricevuta"
+      ]
     },
     {
       "id": "MSL-15",
@@ -227,7 +286,11 @@
         "come fotografo il menu",
         "Come si importa un menu da una foto",
         "Come carico il menu cartaceo",
-        "Come uso Importa foto"
+        "Come uso Importa foto",
+        "Come posso importare un menù da una foto",
+        "Come si legge una foto del menù",
+        "Posso fotografare il menu cartaceo",
+        "Come trasformo la foto del menù in piatti"
       ]
     },
     {
@@ -242,7 +305,11 @@
       "offlineAllowed": true,
       "aliases": [
         "Come cambio la grafica del menù",
-        "Come scelgo un modello per il menu"
+        "Come scelgo un modello per il menu",
+        "Come posso cambiare l’aspetto del menù cartaceo",
+        "Dove scelgo il modello di stampa",
+        "Come imposto la grafica del menù stampato",
+        "Come scelgo lo stile del menù cartaceo"
       ]
     },
     {
@@ -254,7 +321,12 @@
       "q": "Come scelgo la misura del segnatavolo?",
       "a": "Nel percorso documentato, Tavoli e QR, scegli la grafica e controlla che numero e QR siano visibili. Usa Foglio prova A4 e stampa al 100% per confrontare le tre misure; scegli quella adatta al tavolo. Dimensioni e quantità per foglio dipendono dal modello e dalla versione.",
       "offlineAllowed": true,
-      "aliases": []
+      "aliases": [
+        "Come posso cambiare la misura del segnatavolo",
+        "Dove scelgo il formato del segnatavolo",
+        "Come cambio la misura del cartoncino da tavolo",
+        "Quale formato posso scegliere per il segnatavolo"
+      ]
     },
     {
       "id": "MSL-18",
@@ -267,7 +339,11 @@
       "offlineAllowed": true,
       "aliases": [
         "come genero i qr dei tavoli",
-        "come stampo i segnatavoli"
+        "come stampo i segnatavoli",
+        "Come posso stampare i QR dei tavoli",
+        "Come creo i cartoncini con i numeri dei tavoli",
+        "Dove stampo i numeri tavolo",
+        "Come preparo i segnatavoli con QR"
       ]
     },
     {
@@ -279,7 +355,12 @@
       "q": "Come verifico il servizio concluso?",
       "a": "Nel percorso documentato, apri Storico, seleziona anno, mese e giorno e controlla coperti e importi. Esporta il riepilogo se disponibile e conserva una copia di sicurezza. I riepiloghi gestionali non sono documenti fiscali. Se mancano dati, non azzerare o disinstallare l’app.",
       "offlineAllowed": true,
-      "aliases": []
+      "aliases": [
+        "Come posso controllare il servizio dopo la chiusura",
+        "Dove vedo il riepilogo di fine servizio",
+        "Come controllo le comande del servizio concluso",
+        "Come consulto il riepilogo a fine servizio"
+      ]
     },
     {
       "id": "MSL-22",
@@ -299,7 +380,11 @@
         "come si inseriscono le ricette",
         "come aggiungo gli ingredienti alla ricetta",
         "come calcolo il food cost",
-        "come calcolo il costo di un piatto"
+        "come calcolo il costo di un piatto",
+        "Come posso aggiungere una ricetta",
+        "Come registro gli ingredienti di un piatto",
+        "Dove calcolo il costo della ricetta",
+        "Come posso calcolare il costo degli ingredienti"
       ]
     },
     {
@@ -315,7 +400,11 @@
         "Come salvo una copia dei dati",
         "Come faccio il backup sul telefono",
         "Come creo un backup",
-        "Dove salvo il backup"
+        "Dove salvo il backup",
+        "Come posso fare una copia dei miei dati",
+        "Come creo una copia del mio locale",
+        "Dove scarico una copia dei dati",
+        "Come posso salvare un backup in Documenti"
       ]
     },
     {
@@ -337,7 +426,11 @@
         "Come scrivo all’assistenza",
         "Come mando una mail a Sam",
         "Come chiedo aiuto",
-        "Come invio una richiesta di assistenza"
+        "Come invio una richiesta di assistenza",
+        "Come posso contattare Sam",
+        "Dove trovo il modulo di assistenza",
+        "Come invio una mail all’assistenza",
+        "Come apro la bozza email per l’assistenza"
       ]
     }
   ],
