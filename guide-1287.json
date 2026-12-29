@@ -3,8 +3,8 @@
   "language": "it",
   "product": "menu-studio-live",
   "appVersion": 1287,
-  "version": "1.3.2",
-  "revision": 3,
+  "version": "1.3.4",
+  "revision": 4,
   "cards": [
     {
       "id": "MSL-01",
@@ -53,10 +53,17 @@
         "kitchen",
         "cash"
       ],
-      "q": "Come funziona LOCAL ZERO senza Internet?",
-      "a": "Le comande, lo stato dei piatti e i conti possono viaggiare sulla rete Wi-Fi locale con il telefono Android del gestore attivo. Internet serve per download, attivazione, acquisto licenza e menù QR pubblico. Controlla che Wi-Fi sia attivo e che le postazioni siano sulla stessa rete. Se una comanda non risulta confermata, non reinviarla alla cieca.",
+      "q": "Posso lavorare senza Internet dopo l’attivazione?",
+      "a": "Sì. Dopo l’attivazione, il lavoro locale può continuare anche senza Internet. Con più dispositivi serve comunque la stessa rete Wi-Fi del locale e il gestore deve restare attivo. La prima attivazione, l’acquisto e il menù pubblico online richiedono Internet.",
       "offlineAllowed": true,
       "aliases": [
+        "Funziona offline",
+        "Ristorante senza internet",
+        "Local zero senza internet",
+        "Posso lavorare senza connessione internet",
+        "Internet cade durante il servizio",
+        "Wifi senza internet va bene",
+        "Come funziona LOCAL ZERO senza Internet?",
         "come funziona local zero",
         "posso lavorare senza internet",
         "Funziona senza Internet",
@@ -70,17 +77,23 @@
     {
       "id": "MSL-04",
       "sections": [
-        "home",
         "waiter",
+        "home",
         "kitchen",
         "cash"
       ],
-      "q": "Come faccio la prima comanda?",
-      "a": "Configura locale, piatti e un tavolo. Apri Cameriere, scegli tavolo e coperti, aggiungi piatti, quantità e note, poi controlla e invia. In Cucina verifica che la comanda sia visibile e segui la preparazione. In Cassa controlla il conto e chiudi il tavolo. Ritrovi il conto nello Storico.",
+      "q": "Come invio una comanda?",
+      "a": "Apri Cameriere. Scegli il tavolo, indica i coperti e aggiungi i piatti. Controlla quantità ed eventuali note prima di inviare; verifica la conferma prima di ripetere l’invio.",
       "offlineAllowed": true,
       "aliases": [
+        "Come mando una comanda",
+        "Inviare ordine in cucina",
+        "Come si fa la comanda",
+        "Voglio mandare ordine",
+        "Manda comamda",
+        "Come ordino dal cameriere",
+        "Come faccio la prima comanda?",
         "come faccio una comanda",
-        "come invio una comanda",
         "Come prendo una comanda",
         "Come si fa la prima comanda",
         "Come mando un ordine in cucina",
@@ -111,11 +124,18 @@
       "sections": [
         "cash"
       ],
-      "q": "Posso dividere il conto? E lo scontrino?",
-      "a": "Sì, puoi dividere il conto, chiudere il tavolo e consultare lo Storico. Verifica le quote prima di confermare. Per lo scontrino e gli incassi fiscali usa il sistema fiscale del locale.",
+      "q": "Come divido il conto?",
+      "a": "In Cassa apri il tavolo e usa «Dividi conto». Puoi scegliere «In parti uguali» o «Per piatti». Per piatti, scegli la persona e assegna le porzioni. Controlla il suo riepilogo prima di segnare la quota pagata.",
       "offlineAllowed": true,
       "aliases": [
-        "come divido il conto",
+        "Conti separati",
+        "Ciascuno paga il suo",
+        "Quanto paga ogni persona",
+        "Dividi conto per persona",
+        "Dividre il conto",
+        "Assegna piatti ai clienti",
+        "Scontrino e conto separato",
+        "Posso dividere il conto? E lo scontrino?",
         "come posso dividere il conto",
         "Come si divide il conto",
         "Come separo il conto per persona",
@@ -164,13 +184,21 @@
     {
       "id": "MSL-09",
       "sections": [
-        "home",
-        "settings"
+        "settings",
+        "home"
       ],
-      "q": "Come preparo il passaggio a un nuovo telefono?",
-      "a": "Prima di cambiare telefono, verifica un backup completo e prepara il file di recupero su USB o SD separata, dalla sezione Backup. Non disinstallare l’app dal vecchio telefono. Usa il ripristino sul nuovo telefono e controlla menù e archivi prima di abbandonare il vecchio dispositivo. Il backup non trasferisce automaticamente la licenza.",
+      "q": "Ho cambiato telefono: come porto il mio archivio?",
+      "a": "Prima salva un backup sul vecchio telefono e copialo in un luogo privato a cui puoi accedere dal nuovo. Non cancellare l’app vecchia. Sul nuovo telefono va riassociato lo stesso ristorante prima di ripristinare il backup. Se il locale non viene riconosciuto, chiedi assistenza prima di procedere. La copia non trasferisce automaticamente la licenza.",
       "offlineAllowed": true,
       "aliases": [
+        "Ho cambiato telefono",
+        "Cambio cellulare",
+        "Come porto il menu sul nuovo telefono",
+        "Backup su telefono nuovo",
+        "Passare l'archivio su altro telefono",
+        "Cambio telefonno",
+        "Come cambio telefono senza perdere i dati",
+        "Come preparo il passaggio a un nuovo telefono?",
         "Come posso trasferire il lavoro su un telefono nuovo",
         "Come preparo il passaggio a un altro telefono",
         "Come si fa il cambio del telefono del gestore",
@@ -182,32 +210,52 @@
       "sections": [
         "history",
         "menu",
-        "studio"
+        "studio",
+        "cash"
       ],
-      "q": "Come consulto lo Storico e verifico i dati?",
-      "a": "Nello Storico puoi consultare i conti chiusi. Le guide documentano filtri per anno, mese e giorno e l’esportazione CSV. Verifica disponibilità e conservazione dell’archivio nella tua versione e conserva copie di sicurezza.",
+      "q": "Dove vedo i conti già chiusi?",
+      "a": "Apri Storico e scegli anno, mese e giorno. I riepiloghi riguardano i conti chiusi; un tavolo aperto si controlla in Cassa. La media per persona è il totale dei conti chiusi diviso per i coperti registrati, non il guadagno.",
       "offlineAllowed": true,
       "aliases": [
+        "Dove vedo lo storico",
+        "Cosa ho incassato ieri",
+        "Storico conti",
+        "Riepilogo vendite ristorante",
+        "Storico mensile",
+        "Conti chiusi di oggi",
+        "Come consulto lo Storico e verifico i dati?",
         "Dove trovo lo storico",
         "Dove vedo gli incassi passati",
         "Come posso vedere lo storico",
         "Dove trovo i dati dei giorni scorsi",
         "Come consulto il riepilogo di un mese",
-        "Come consulto gli incassi di ieri"
+        "Come consulto gli incassi di ieri",
+        "Come verifico il servizio concluso?",
+        "Come posso controllare il servizio dopo la chiusura",
+        "Dove vedo il riepilogo di fine servizio",
+        "Come controllo le comande del servizio concluso",
+        "Come consulto il riepilogo a fine servizio"
       ]
     },
     {
       "id": "MSL-12",
       "sections": [
+        "menu",
         "home",
         "settings",
-        "menu",
         "studio"
       ],
       "q": "Come si crea un nuovo menù?",
-      "a": "Sul telefono del gestore, apri Menù. Tocca «+ Categoria» se devi creare la prima categoria. Poi tocca «+ Aggiungi piatto»: inserisci nome, categoria e prezzo, verifica ingredienti e allergeni e salva. Ripeti per ogni piatto. Se hai già un menù cartaceo, usa «Importa foto» e controlla i dati riconosciuti prima di importarli.",
+      "a": "Apri Menù. Usa «+ Categoria», poi «Aggiungi piatto» per inserire nome, categoria e prezzo. Verifica ingredienti e allergeni. Tocca «Salva modifiche» e, se vuoi impaginarlo, «Continua alla grafica».",
       "offlineAllowed": true,
       "aliases": [
+        "Come posso creare un nuovo menù",
+        "Come faccio un menu nuovo",
+        "Come creo il menu del locale",
+        "Voglio fare il menu da zero",
+        "Dove creo il menu",
+        "Nuovo menu ristorante",
+        "Come si crea un nuovo mennu",
         "Vorrei creare un nuovo menù",
         "Come creo il mio primo menù",
         "Come faccio un menu da zero",
@@ -221,7 +269,6 @@
         "Ciao, come si crea un nuovo menù?",
         "Come aggiungo una categoria al menù",
         "Come creo una categoria",
-        "Come aggiungo un piatto",
         "Come inserisco un piatto nel menu",
         "Dove inserisco i piatti del mio locale",
         "Come aggiungo i piatti al menu",
@@ -230,7 +277,6 @@
         "Nuovo menu",
         "Aggiungere un piatto",
         "Posso creare un nuovo menu",
-        "Come posso creare un nuovo menù",
         "Come posso fare un menù nuovo",
         "Come faccio a creare il mio primo menu",
         "Come posso aggiungere un piatto al menù"
@@ -239,16 +285,23 @@
     {
       "id": "MSL-13",
       "sections": [
-        "home",
         "settings",
+        "home",
         "waiter",
         "kitchen",
         "cash"
       ],
-      "q": "Come aggiungo un secondo Android?",
-      "a": "Nel percorso documentato, sul gestore apri Impostazioni del locale, Dispositivi e collaboratori, Trasferisci app; scegli la mansione. Segui le indicazioni LOCAL ZERO per rete e invito. Installa il pacchetto proveniente dal gestore, verifica locale e mansione e prova una comanda prima del servizio. La modalità di trasferimento dipende dalla versione.",
+      "q": "Come collego una seconda postazione Android?",
+      "a": "Sul gestore apri Dispositivi e collaboratori, poi «Trasferisci app». Seleziona Cameriere, Cucina o Cassa, segui l’invito e collega il secondo Android alla rete del locale. Verifica locale e mansione prima dell’uso.",
       "offlineAllowed": true,
       "aliases": [
+        "Collegare secondo telefono",
+        "Come aggiungo dipendente",
+        "Configura postazione cucina",
+        "Collega telefono cameriere",
+        "Due cellulari ristorante",
+        "Associa collaboratore wifi",
+        "Come aggiungo un secondo Android?",
         "Come posso aggiungere un secondo telefono",
         "Come collego un altro Android al locale",
         "Come aggiungo una postazione Android",
@@ -262,10 +315,18 @@
         "kitchen",
         "cash"
       ],
-      "q": "Come verifico che la comanda sia arrivata in cucina?",
-      "a": "Controlla sulla postazione Cucina se la comanda è visibile e, sul telefono del cameriere, se l’app mostra la conferma. Se non hai conferma, verifica con la cucina prima di riprovare, per evitare una doppia comanda.",
+      "q": "Dove controllo se la cucina ha ricevuto la comanda?",
+      "a": "Apri la postazione Cucina e verifica che la comanda sia visibile. In Cameriere controlla «Consegne» e le conferme. Se manca la conferma, controlla il Wi-Fi del locale e LOCAL ZERO; non inviare due volte alla cieca.",
       "offlineAllowed": true,
       "aliases": [
+        "Non vedo le comande",
+        "La cucina non riceve",
+        "Non arrivano gli ordini",
+        "Ricezione in cucina",
+        "Non arrivano le comamde",
+        "Dove vedo gli ordini in cucina",
+        "Come controllo la ricezione",
+        "Come verifico che la comanda sia arrivata in cucina?",
         "Come controllo che la comanda sia arrivata",
         "Dove vedo se la cucina ha ricevuto la comanda",
         "Come verifico lo stato di invio della comanda",
@@ -278,10 +339,17 @@
         "menu",
         "studio"
       ],
-      "q": "Come leggo il menù con una fotografia?",
-      "a": "Nel percorso documentato, scatta o carica una pagina intera, ben illuminata, poi usa Leggi la foto. Verifica nomi, prezzi e ingredienti e importa soltanto le righe corrette. Non inventare i prezzi mancanti. I risultati OCR possono contenere errori.",
+      "q": "Come importo una foto del menù?",
+      "a": "In Menù tocca «Importa foto», scegli una pagina ben illuminata e usa «Leggi la foto». Controlla nomi, prezzi, categorie e allergeni. Seleziona le voci corrette, poi tocca «Importa le voci selezionate» e «Salva modifiche».",
       "offlineAllowed": true,
       "aliases": [
+        "Caricare il menu da una foto",
+        "Scansionare il menu cartaceo",
+        "Convertire una foto in piatti",
+        "Leggere la foto del menù",
+        "Importare un menu gia stampato",
+        "Inportare fotografia menù",
+        "Come leggo il menù con una fotografia?",
         "come importo il menu da una foto",
         "come fotografo il menu",
         "Come si importa un menu da una foto",
@@ -296,15 +364,22 @@
     {
       "id": "MSL-16",
       "sections": [
-        "menu",
         "studio",
+        "menu",
         "settings"
       ],
-      "q": "Come scelgo la grafica del menù cartaceo?",
-      "a": "Nel percorso documentato, in Grafica del menù scegli il modello, controlla copertina e interno, formato e colonne. Seleziona e sposta gli elementi; conferma con Usa questa grafica e apri Stampa menù. Il menù cartaceo e il segnatavolo con QR sono elementi distinti. Verifica i controlli disponibili nella tua versione.",
+      "q": "Come scelgo la grafica del menù?",
+      "a": "Apri Grafica, prova i modelli in anteprima e tocca «Usa questa grafica». Puoi cambiare il numero di colonne e usare «Personalizza» per sistemare gli elementi.",
       "offlineAllowed": true,
       "aliases": [
-        "Come cambio la grafica del menù",
+        "Come cambio la grafica del menu",
+        "Scegliere modello menu",
+        "Dove cambio il layout",
+        "Impostare due colonne nel menù",
+        "Posso personalizzare il menu",
+        "Come modifico l'impaginazione",
+        "Modello graffica menù",
+        "Come scelgo la grafica del menù cartaceo?",
         "Come scelgo un modello per il menu",
         "Come posso cambiare l’aspetto del menù cartaceo",
         "Dove scelgo il modello di stampa",
@@ -347,22 +422,6 @@
       ]
     },
     {
-      "id": "MSL-19",
-      "sections": [
-        "history",
-        "cash"
-      ],
-      "q": "Come verifico il servizio concluso?",
-      "a": "Nel percorso documentato, apri Storico, seleziona anno, mese e giorno e controlla coperti e importi. Esporta il riepilogo se disponibile e conserva una copia di sicurezza. I riepiloghi gestionali non sono documenti fiscali. Se mancano dati, non azzerare o disinstallare l’app.",
-      "offlineAllowed": true,
-      "aliases": [
-        "Come posso controllare il servizio dopo la chiusura",
-        "Dove vedo il riepilogo di fine servizio",
-        "Come controllo le comande del servizio concluso",
-        "Come consulto il riepilogo a fine servizio"
-      ]
-    },
-    {
       "id": "MSL-22",
       "sections": [
         "home",
@@ -390,13 +449,22 @@
     {
       "id": "MSL-23",
       "sections": [
-        "home",
-        "settings"
+        "settings",
+        "home"
       ],
-      "q": "Come faccio un backup locale?",
-      "a": "Sul telefono del gestore, apri la sezione Backup e usa il pulsante di salvataggio. Scegli la cartella di destinazione quando Android lo chiede. Il backup locale non richiede un PIN obbligatorio. Per preparare un recupero dopo una reinstallazione, usa prima «Ripristina e altre opzioni → Prepara il recupero senza PIN» e conserva il file di recupero su USB o SD, separato dal backup. Non disinstallare l’app prima di aver controllato entrambi i file.",
+      "q": "Come faccio un backup locale con la 1288?",
+      "a": "In Archivio e sicurezza tocca «Salva backup». La prima volta Android ti chiede di scegliere una sottocartella in Documenti: conferma l’accesso. Attendi lo stato di backup salvato. Il PIN è facoltativo; la copia normale non è cifrata, quindi tienila privata. Nella 1288 non è obbligatorio usare una chiavetta o una scheda SD.",
       "offlineAllowed": true,
       "aliases": [
+        "Come salvo il backup",
+        "Dove faccio un backup",
+        "Backup manuale",
+        "Salva backup",
+        "Backup senza chiavetta",
+        "Devo usare una SD per il backup",
+        "Salva bakup",
+        "Dove finisce il backup in locale",
+        "Come faccio un backup locale?",
         "Come salvo una copia dei dati",
         "Come faccio il backup sul telefono",
         "Come creo un backup",
@@ -419,10 +487,18 @@
         "menu",
         "studio"
       ],
-      "q": "Come contatto l’assistenza?",
-      "a": "Apri Aiuto Sam. Se la guida in chat non risponde alla tua domanda, scegli il modulo email e descrivi cosa stavi facendo. MENU STUDIO LIVE apre Gmail o un’app di posta con il messaggio già compilato. Controlla il testo e premi «Invia» nell’app di posta: aprire la bozza non equivale a inviarla. Non inserire password o dati dei clienti.",
+      "q": "Come scrivo all’assistenza Gmail?",
+      "a": "Apri Aiuto Sam. Se la chat non ha una risposta affidabile, tocca «Scrivi una mail», compila il modulo e apri Gmail o l’app di posta. L’indirizzo è mxsliveassistenza@gmail.com. Controlla il testo e premi «Invia» nella posta. Includi versione, operazione e messaggio a schermo; niente PIN o codici di attivazione.",
       "offlineAllowed": true,
       "aliases": [
+        "Come contatto assistenza",
+        "Dove scrivo a Sam",
+        "Mail assistenza",
+        "Aiuto via Gmail",
+        "Assistenza diretta",
+        "Dove mando una mail a Sam",
+        "Assitenza app",
+        "Come contatto l’assistenza?",
         "Come scrivo all’assistenza",
         "Come mando una mail a Sam",
         "Come chiedo aiuto",
@@ -431,6 +507,887 @@
         "Dove trovo il modulo di assistenza",
         "Come invio una mail all’assistenza",
         "Come apro la bozza email per l’assistenza"
+      ]
+    },
+    {
+      "id": "MSL-30",
+      "sections": [
+        "home"
+      ],
+      "q": "Da dove scarico MENU STUDIO LIVE?",
+      "a": "Apri mxslive.com sul telefono Android e usa il pulsante di download di MENU STUDIO LIVE. Apri il file APK appena scaricato. Usa solo il sito ufficiale, non file ricevuti da persone sconosciute.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Dove scarico la app",
+        "Link APK",
+        "Dove trovo il download",
+        "Scaricare la 1288",
+        "Dove si prende menu studio",
+        "Scarica aplicazione",
+        "Sito ufficiale download"
+      ]
+    },
+    {
+      "id": "MSL-31",
+      "sections": [
+        "home"
+      ],
+      "q": "Come installo il file APK su Android?",
+      "a": "Tocca il file APK da Download e segui la finestra di Android. Se Android ti chiede il permesso di installare da questa fonte, concedilo solo all’app con cui hai aperto l’APK ufficiale e poi torna all’installazione. Dopo puoi disattivare quel permesso. Se Android blocca il file o ne segnala la pericolosità, fermati e usa Aiuto Sam.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Come installare apk",
+        "Ho scaricato il file cosa faccio",
+        "Installa app sconosciute",
+        "Consenti da questa fonte",
+        "Dove apro il file scaricato",
+        "Installazzione Android",
+        "Come apro apk"
+      ]
+    },
+    {
+      "id": "MSL-32",
+      "sections": [
+        "home"
+      ],
+      "q": "Come inizio la prova gratuita?",
+      "a": "Apri l’app con Internet attivo. Nella schermata di attivazione scegli la prova gratuita e attendi la conferma prima di chiudere. Non servono carta o codice cliente per iniziare. Dopo l’attivazione puoi usare il gestionale anche senza Internet.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Attiva 7 giorni",
+        "Come provo la app",
+        "Inizia la prova gratuita",
+        "Come parte la settimana gratis",
+        "Prova senza carta",
+        "Voglio provare prima",
+        "Attivare prova gratutita"
+      ]
+    },
+    {
+      "id": "MSL-33",
+      "sections": [
+        "home"
+      ],
+      "q": "Quanto dura la prova e cosa succede alla scadenza?",
+      "a": "La prova dura sette giorni dall’attivazione. Terminati i sette giorni, per continuare a usare il gestionale occorre attivare la licenza. Non disinstallare l’app per riprovare: conserva i dati e controlla la schermata di attivazione.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Quanto dura la prova",
+        "Scadenza prova",
+        "Quando finiscono i 7 giorni",
+        "Cosa succede dopo una settimana",
+        "Prova scaduta",
+        "Ho finito i sette giorni",
+        "Quando scade la prova grauita"
+      ]
+    },
+    {
+      "id": "MSL-34",
+      "sections": [
+        "home"
+      ],
+      "q": "Come recupero la prova sullo stesso telefono?",
+      "a": "Con Internet attivo, nella schermata di attivazione usa «Recupera prova su questo telefono» se compare. Il recupero non fa ripartire i sette giorni. Se non riesci a recuperarla, lascia installata l’app e invia all’assistenza il messaggio che vedi, senza codici segreti.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Recuperare i giorni rimasti",
+        "Recupera prova sul telefono",
+        "Recuperare prova già attivata",
+        "Come riprendo la prova",
+        "Come recupero i miei sette giorni",
+        "Recupro prova gratis"
+      ]
+    },
+    {
+      "id": "MSL-35",
+      "sections": [
+        "home"
+      ],
+      "q": "Quanto costa la licenza?",
+      "a": "Costa 45 € una tantum, senza abbonamento. Puoi provare l’app gratuitamente per sette giorni prima di decidere. Dopo l’attivazione la licenza è permanente per l’installazione autorizzata; non dare per scontato che si sposti su un altro telefono.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Quanto costa",
+        "Prezzo della app",
+        "Costo mensile",
+        "Si paga ogni mese",
+        "Licenza una tantum",
+        "Serve abbonamento",
+        "Quanto viene la licensa",
+        "Devo rinnovare la licenza"
+      ]
+    },
+    {
+      "id": "MSL-36",
+      "sections": [
+        "home"
+      ],
+      "q": "Dove trovo il codice cliente di 8 caratteri?",
+      "a": "Con Internet, apri «Attiva licenza», espandi «Acquista la licenza · 45 €» e tocca «Copia codice dispositivo». L’app mostra e copia il codice di 8 caratteri. Copiarlo non apre Stripe e non costa nulla. Il codice non viene creato solo perché hai attivato la prova.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Dove trovo il codice cliente",
+        "Come copio il codice dispositivo",
+        "Codice di 8 caratteri",
+        "Quale codice metto su Stripe",
+        "Codice acquisto",
+        "Codice dell'app",
+        "Codcie cliente",
+        "Come ottengo il cod cliente"
+      ]
+    },
+    {
+      "id": "MSL-37",
+      "sections": [
+        "home"
+      ],
+      "q": "Come compro la licenza di MENU STUDIO LIVE?",
+      "a": "Dall’app apri «Acquista la licenza · 45 €», copia il codice dispositivo e tocca «Acquista · 45 €» per aprire Stripe. Incolla gli 8 caratteri nel campo MENU STUDIO LIVE e controlla i dati prima di confermare. Riceverai dall’assistenza il codice di attivazione dopo la verifica dell’incasso.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Come compro la licenza",
+        "Dove acquisto l'app",
+        "Comprare menu studio",
+        "Acquisto 45 euro",
+        "Dove metto il codice Stripe",
+        "Acquistare dopo la prova",
+        "Come compro la lisccenza"
+      ]
+    },
+    {
+      "id": "MSL-38",
+      "sections": [
+        "home"
+      ],
+      "q": "Come attivo la licenza ricevuta via email?",
+      "a": "Sul telefono che ha generato il codice cliente, con Internet attivo, apri «Attiva licenza». Incolla il codice di attivazione di 12 caratteri e conferma con «Attiva MENU STUDIO LIVE». Aspetta l’esito positivo. Il codice cliente di 8 caratteri va invece usato in fase d’acquisto. Dopo la conferma non serve Internet per riaprire la licenza sullo stesso telefono.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Come attivo la licenza",
+        "Ho ricevuto il codice a 12 caratteri",
+        "Dove incollo il codice di attivazione",
+        "Attivare versione completa",
+        "Come inserisco il codice FULL",
+        "Dove scrivo la licenza",
+        "Attivazzione licenza"
+      ]
+    },
+    {
+      "id": "MSL-39",
+      "sections": [
+        "home"
+      ],
+      "q": "Posso usare la licenza dopo aver cambiato telefono?",
+      "a": "Il backup e la licenza sono due cose diverse: copiare l’archivio non attiva la licenza sul nuovo telefono. Conserva il vecchio telefono e contatta Aiuto Sam con il riferimento dell’acquisto per la riemissione. Non inviare il PIN del backup o il codice di attivazione.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Trasferire licenza su un nuovo telefono",
+        "Attivare la licenza sul cellulare nuovo",
+        "Ho cambiato telefono e ho la licenza",
+        "Posso spostare la licenza",
+        "Cambio dispositivo licenza",
+        "Riemmissione licenza"
+      ]
+    },
+    {
+      "id": "MSL-40",
+      "sections": [
+        "home"
+      ],
+      "q": "Come creo il mio ristorante al primo avvio?",
+      "a": "Nella schermata iniziale del gestore tocca «Crea il tuo ristorante» e segui i passaggi mostrati. Se hai già un locale e uno storico da recuperare, non creare un nuovo ristorante solo per superare la schermata: conserva i dati e usa il percorso di recupero.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Come creo un ristorante",
+        "Crea il tuo ristorante",
+        "Configurare il locale da zero",
+        "Primo avvio del ristorante",
+        "Aggiungere il mio ristorante",
+        "Creare ristorannte"
+      ]
+    },
+    {
+      "id": "MSL-41",
+      "sections": [
+        "settings"
+      ],
+      "q": "Come cambio i dati del mio locale?",
+      "a": "Dalla Home del gestore apri Impostazioni del locale e poi la sezione con nome e dati del locale. Controlla i campi e salva. Modificare i dati del locale non richiede la creazione di un nuovo ristorante.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Cambi nome del ristorante",
+        "Come modifico i dati del ristorante",
+        "Nome e dati del locale",
+        "Dove cambio nome locale",
+        "Modificare dati ristorante",
+        "Modificare nome ristorannte"
+      ]
+    },
+    {
+      "id": "MSL-42",
+      "sections": [
+        "settings"
+      ],
+      "q": "Come funziona il backup automatico della 1288?",
+      "a": "Dopo il primo salvataggio, con menù salvato e cartella accessibile, l’app controlla il backup alla riapertura. Quando sono passati dieci giorni salva una nuova copia. Restano le tre copie normali verificate più recenti. Se l’app resta chiusa non parte un backup a un’ora fissa.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Backup automatico",
+        "Ogni quanto salva il backup",
+        "Quante copie conserva",
+        "Salvataggio ogni 10 giorni",
+        "Perché backup alla riapertura",
+        "Backup con app chiusa",
+        "Backp automatico"
+      ]
+    },
+    {
+      "id": "MSL-43",
+      "sections": [
+        "settings"
+      ],
+      "q": "Posso proteggere il backup con un PIN?",
+      "a": "In Archivio e sicurezza scegli «Protezione con PIN». È facoltativa. Se la attivi, annota in un posto sicuro il PIN di otto cifre mostrato dall’app: servirà per il ripristino delle copie protette. Non comunicarlo all’assistenza. Le copie normali senza PIN vanno tenute private.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Serve un pin per il backup",
+        "Backup senza pin",
+        "Come attivo il pin del backup",
+        "PIN facoltativo",
+        "Pin di otto cifre",
+        "Proteggere la copia",
+        "Backup con pinn"
+      ]
+    },
+    {
+      "id": "MSL-44",
+      "sections": [
+        "settings"
+      ],
+      "q": "Come ripristino un backup nella 1288?",
+      "a": "In Archivio e sicurezza scegli «Ripristina backup», poi «Scegli copia». Seleziona un backup verificato dello stesso ristorante. Se la copia è protetta serve il suo PIN. Il ripristino sostituisce i dati del locale al prossimo avvio: salva prima i dati che vuoi conservare.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Ripristinare il backup",
+        "Dove scelgo la copia",
+        "Recuperare archivio da backup",
+        "Importare il mio backup",
+        "Come carico una copia salvata",
+        "Come rispristino il backup"
+      ]
+    },
+    {
+      "id": "MSL-45",
+      "sections": [
+        "settings"
+      ],
+      "q": "Come cambio la cartella dei backup?",
+      "a": "Nella 1288 apri Archivio e sicurezza → Altre opzioni → Cambia cartella backup. Scegli una sottocartella in Documenti e concedi l’accesso. Fai «Salva backup» e verifica il risultato. Non eliminare le copie precedenti.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Cambia cartella backup",
+        "Dove scelgo cartella backup",
+        "Spostare destinazione backup",
+        "Nuova cartella backup",
+        "Dove salvare il file",
+        "Cartela backup"
+      ]
+    },
+    {
+      "id": "MSL-46",
+      "sections": [
+        "home"
+      ],
+      "q": "Come aggiorno l’app mantenendo i dati?",
+      "a": "Salva e verifica un backup prima di aggiornare. Scarica dal sito ufficiale l’APK più recente e aprilo senza disinstallare l’app. Prosegui se Android propone un aggiornamento dell’app esistente. Se chiede di rimuoverla o segnala un conflitto, fermati e scrivi all’assistenza. Dopo l’aggiornamento controlla menù, locale e licenza.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Come aggiorno l'app",
+        "Aggiornare alla 1288",
+        "Installare sopra la versione precedente",
+        "I dati restano con aggiornamento",
+        "Mantengo prova e menu dopo aggiornamento",
+        "Aggiornamnto senza perdere dati",
+        "Come aggiorno da 1286"
+      ]
+    },
+    {
+      "id": "MSL-47",
+      "sections": [
+        "home"
+      ],
+      "q": "Ho aperto la bozza Gmail: la richiesta è già partita?",
+      "a": "No. La comparsa della bozza non equivale a un invio. Controlla destinatario e testo, premi «Invia» in Gmail e verifica la richiesta nella cartella Inviati. Se non hai un’app di posta configurata, scrivi dal tuo account a mxsliveassistenza@gmail.com.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Ho aperto Gmail cosa faccio",
+        "La bozza è stata inviata",
+        "Devo premere invia in gmail",
+        "Come capisco se ho scritto all’assistenza",
+        "Email in bozza",
+        "Come mando la richesta"
+      ]
+    },
+    {
+      "id": "MSL-48",
+      "sections": [
+        "home"
+      ],
+      "q": "Cosa scrivo nella richiesta di assistenza?",
+      "a": "Indica la versione, la schermata e cosa hai premuto subito prima. Se compare un messaggio, copialo senza includere dati dei clienti. Per una verifica d’acquisto puoi indicare il riferimento della ricevuta; non inviare PIN, password, codici di attivazione o dati della carta.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Che dati servono per assistenza",
+        "Cosa mettere nella mail di aiuto",
+        "Informazioni per il supporto",
+        "Cosa scrivo a Sam",
+        "Come descrivo la richiesta",
+        "Cosa scrivo all assistensa"
+      ]
+    },
+    {
+      "id": "MSL-49",
+      "sections": [
+        "menu"
+      ],
+      "q": "Come aggiungo un piatto?",
+      "a": "In Menù tocca «Aggiungi piatto». Inserisci il nome, scegli la categoria e metti il prezzo. Conferma con «Salva e chiudi», poi premi «Salva modifiche».",
+      "offlineAllowed": true,
+      "aliases": [
+        "Inserire un nuovo piatto",
+        "Mettere una portata",
+        "Aggiungi pietanza",
+        "Nuovo piatto nel menu",
+        "Come faccio ad aggiungere una voce",
+        "Come agiungo un piatto"
+      ]
+    },
+    {
+      "id": "MSL-50",
+      "sections": [
+        "menu"
+      ],
+      "q": "Come modifico il prezzo di un piatto?",
+      "a": "In Menù trova il piatto, tocca «Modifica» e correggi «Prezzo (€)». Tocca «Salva e chiudi», poi «Salva modifiche».",
+      "offlineAllowed": true,
+      "aliases": [
+        "Cambiare prezzo piatto",
+        "Correggere il prezzo di una pizza",
+        "Ho sbagliato il prezzo di un piatto",
+        "Quanto costa il piatto dove si cambia",
+        "Modificare prezzo di una portata",
+        "Come cambio un prezo",
+        "Cambiare prezzi nel menu",
+        "Come impostare il prezzo di un piatto"
+      ]
+    },
+    {
+      "id": "MSL-51",
+      "sections": [
+        "menu"
+      ],
+      "q": "Dove scrivo descrizione e ingredienti del piatto?",
+      "a": "Apri Menù, tocca «Modifica» sul piatto e compila «Descrizione e ingredienti». Per gli allergeni usa il campo separato. Tocca «Salva e chiudi», poi «Salva modifiche». Se cerchi il calcolo dei costi della ricetta, usa invece Gestionale → Costi e ingredienti.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Come metto gli ingredienti nel menù",
+        "Come scrivere la descrizione del piatto",
+        "Dove scrivo cosa contiene il piatto",
+        "Descrizione sul menu",
+        "Dove indico gli ingredenti nel piatto"
+      ]
+    },
+    {
+      "id": "MSL-52",
+      "sections": [
+        "menu"
+      ],
+      "q": "Dove si indicano gli allergeni nel menù?",
+      "a": "Apri «Modifica» sul piatto e controlla il campo «Allergeni». Verifica le informazioni con chi prepara il piatto: una foto importata non le certifica. Spunta «Dati e allergeni verificati dal gestore» soltanto dopo la verifica, poi salva il piatto e il menù.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Come inserisco gli allergeni",
+        "Dove segno gli allergeni nel menu",
+        "Gli allergeni della foto sono sicuri",
+        "Come verifico gli allergeni",
+        "Come correggo gli allergeni di un piatto",
+        "Alergeni nel menù"
+      ]
+    },
+    {
+      "id": "MSL-53",
+      "sections": [
+        "menu"
+      ],
+      "q": "Come nascondo un piatto esaurito?",
+      "a": "In Menù apri «Modifica» sul piatto, togli la spunta a «Disponibile ai clienti» e salva il piatto e il menù. Per rimetterlo a disposizione, riattiva la stessa spunta.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Un piatto è finito",
+        "Come nascondo un piatto",
+        "Come rendo un piatto non disponibile",
+        "Esaurito stasera",
+        "Togliere temporaneamente una portata",
+        "Piatto non disponibbile"
+      ]
+    },
+    {
+      "id": "MSL-54",
+      "sections": [
+        "menu"
+      ],
+      "q": "Come aggiungo o rinomino una categoria?",
+      "a": "In Menù tocca «+ Categoria». Per cambiare il nome di una categoria già presente, tocca la sua etichetta, correggi il nome e usa «Salva nome». Infine salva le modifiche al menù.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Come aggiungo una categoria",
+        "Voglio una categoria dolci",
+        "Come cambio nome alla categoria",
+        "Rinominare una categoria",
+        "Creare sezione antipasti",
+        "Nuova categoria del menu",
+        "Aggiungere cattegoria"
+      ]
+    },
+    {
+      "id": "MSL-55",
+      "sections": [
+        "menu"
+      ],
+      "q": "Come sposto un piatto in un’altra categoria?",
+      "a": "In Menù apri «Modifica» sul piatto, seleziona la categoria corretta e tocca «Salva e chiudi», poi «Salva modifiche». Se la categoria non esiste ancora, creala prima.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Piatto nella categoria sbagliata",
+        "Spostare una portata ai primi",
+        "Cambiare categoria a un piatto",
+        "Assegnare una categoria al piatto",
+        "Piatto nella categora sbagliata"
+      ]
+    },
+    {
+      "id": "MSL-56",
+      "sections": [
+        "menu"
+      ],
+      "q": "Come correggo le voci lette da una foto?",
+      "a": "In Menù apri «Piatti da verificare». Tocca «Modifica» accanto alla voce, controlla nome, prezzo e categoria e verifica di persona gli allergeni. Salva il piatto, poi usa «Salva modifiche».",
+      "offlineAllowed": true,
+      "aliases": [
+        "La foto ha letto male un prezzo",
+        "Piatti importati nella categoria sbagliata",
+        "Come correggo un piatto importato",
+        "Lettura foto sbagliata",
+        "Da verificare dopo importazione",
+        "La scansione ha sbagliato i prezzi"
+      ]
+    },
+    {
+      "id": "MSL-57",
+      "sections": [
+        "menu"
+      ],
+      "q": "Come imposto il prezzo del coperto?",
+      "a": "In Menù apri «Coperto», attiva «Applica il coperto» e indica il prezzo per persona. Tocca «Salva modifiche». Per il numero di persone del tavolo, inserisci invece i coperti nella comanda.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Dove metto il costo del coperto",
+        "Cambiare coperto per persona",
+        "Mettere due euro di coperto",
+        "Disattivare il coperto",
+        "Prezzo coperto",
+        "Configurare il copertto"
+      ]
+    },
+    {
+      "id": "MSL-58",
+      "sections": [
+        "studio"
+      ],
+      "q": "Come stampo il menù?",
+      "a": "In Grafica scegli il modello e il «Formato di stampa»: «Con copertina · a libro» o «Senza copertina · A4 fronte-retro». Controlla l’anteprima e tocca «Stampa menù» quando il comando è disponibile. Verifica formato e opzioni prima di stampare.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Stampare menù A4",
+        "Stampare il menu fronte retro",
+        "Stampare menù a libro",
+        "Dove trovo stampa menù",
+        "Stampa menù con copertina",
+        "Come stmpo il menu"
+      ]
+    },
+    {
+      "id": "MSL-59",
+      "sections": [
+        "studio"
+      ],
+      "q": "Come preparo i segnatavoli?",
+      "a": "Apri «Tavoli e QR». Scegli e conferma un modello. Usa «Personalizza» se vuoi spostare o ridimensionare gli elementi, poi salva. Seleziona i tavoli e, quando disponibile, usa «Stampa segnatavoli A4».",
+      "offlineAllowed": true,
+      "aliases": [
+        "Come faccio i segnatavoli",
+        "Stampare cartoncini con i numeri dei tavoli",
+        "Preparare cavallotti per tavolo",
+        "Cambiare modello segnatavolo",
+        "Dove stampo i numeri dei tavoli",
+        "Come faccio i segna tavoli"
+      ]
+    },
+    {
+      "id": "MSL-60",
+      "sections": [
+        "studio"
+      ],
+      "q": "Come controllo che il QR stampato apra il tavolo giusto?",
+      "a": "Prima di stampare tutte le copie, inquadra il QR di prova con un altro telefono e controlla che apra il menù del tavolo giusto. Per un QR locale collega prima il telefono alla rete del locale. Non usare il QR riservato allo staff.",
+      "offlineAllowed": true,
+      "aliases": [
+        "QR del tavolo come si prova",
+        "Come controllo il codice qr del tavolo",
+        "Qr sul segnatavolo",
+        "Scansionare il qr del menù del tavolo",
+        "Come verifico il qr prima di stampare"
+      ]
+    },
+    {
+      "id": "MSL-61",
+      "sections": [
+        "menu"
+      ],
+      "q": "Dove ritrovo il menù salvato?",
+      "a": "Controlla di aver aperto il locale giusto e svuota la ricerca in Menù. Se il menù non ricompare, non disinstallare né cancellare i dati: verifica se hai una copia di sicurezza valida oppure scrivi ad Aiuto Sam.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Dove è finito il menù salvato",
+        "Dove ritrovo il mio menu",
+        "Come ritrovo il mennu",
+        "Come rivedo i piatti che avevo salvato",
+        "Il menù è vuoto",
+        "Il mio menù non c'è più"
+      ]
+    },
+    {
+      "id": "MSL-62",
+      "sections": [
+        "waiter"
+      ],
+      "q": "Dove inserisco i coperti del tavolo?",
+      "a": "In Cameriere, quando apri la comanda, indica quante persone sono al tavolo. Sono i coperti registrati: se non li indichi, i riepiloghi possono risultare incompleti.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Dove metto i coperti",
+        "Come aggiungo coperti",
+        "Quante persone al tavolo",
+        "Numero commensali",
+        "Inserire coperti tavolo",
+        "Coperi comanda"
+      ]
+    },
+    {
+      "id": "MSL-63",
+      "sections": [
+        "waiter"
+      ],
+      "q": "Come vedo i tavoli e le chiamate dei clienti?",
+      "a": "Apri Cameriere → Situazione tavoli. Da lì puoi distinguere i tavoli liberi da quelli occupati e prendere in carico o chiudere una chiamata del cliente.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Quali tavoli sono liberi",
+        "Dove vedo tavoli occupati",
+        "Chiamata dal tavolo",
+        "Gestire campanello tavolo",
+        "Come chiudo una chiamata",
+        "Il cliente chiama"
+      ]
+    },
+    {
+      "id": "MSL-64",
+      "sections": [
+        "waiter"
+      ],
+      "q": "Dove vedo le notifiche del Cameriere?",
+      "a": "Tocca «Notifiche» per vedere le chiamate dei clienti e i piatti pronti da servire. Per gestire una chiamata, apri «Situazione tavoli».",
+      "offlineAllowed": true,
+      "aliases": [
+        "Notifiche cameriere",
+        "Dove vedo piatti pronti",
+        "Come so che il piatto è pronto",
+        "Avvisi del cameriere",
+        "Notifiche tavoli",
+        "Piatti pronti da servire"
+      ]
+    },
+    {
+      "id": "MSL-65",
+      "sections": [
+        "kitchen"
+      ],
+      "q": "Come inizio e termino una preparazione?",
+      "a": "In Cucina apri la comanda, premi «Avvia» sul piatto. Quando hai finito premi «Pronta». Se ci sono note, leggile prima di avviare la preparazione.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Come inizio a cucinare",
+        "Mettere piatto in preparazione",
+        "Come segno piatto pronto",
+        "Avvia preparazione cucina",
+        "Cambiare stato comanda",
+        "Comanda pronta"
+      ]
+    },
+    {
+      "id": "MSL-66",
+      "sections": [
+        "kitchen"
+      ],
+      "q": "Cosa misurano i timer della cucina?",
+      "a": "Il tempo della comanda parte all’arrivo. Il timer del piatto parte da quando premi «Avvia». Segna il piatto pronto quando hai finito.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Dove vedo il timer cucina",
+        "Quanto tempo è in preparazione",
+        "Tempo comanda cucina",
+        "Timer piatti",
+        "Cronometrro cucina",
+        "Da quanto aspetta la cucina"
+      ]
+    },
+    {
+      "id": "MSL-67",
+      "sections": [
+        "kitchen"
+      ],
+      "q": "Come attivo gli avvisi in cucina?",
+      "a": "In Cucina usa «Attiva avvisi» per gli avvisi sonori. La campanella mostra le nuove comande con piatti da preparare. Controlla comunque che la comanda sia visibile.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Come attivo suono cucina",
+        "Campanella cucina",
+        "Avviso nuova comanda",
+        "Suoneria ordini in cucina",
+        "Notiffica cucina",
+        "Dove trovo gli avvisi in cucina"
+      ]
+    },
+    {
+      "id": "MSL-68",
+      "sections": [
+        "kitchen"
+      ],
+      "q": "Come vedo le aggiunte a una comanda?",
+      "a": "Se il Cameriere fa un nuovo invio per lo stesso tavolo, in Cucina controlla la voce «AGGIORNAMENTO» distinta dalla comanda iniziale. Leggi le nuove righe prima di rimettere in preparazione piatti già fatti.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Piatti aggiunti dopo invio",
+        "Aggiornamento comanda cucina",
+        "Seconda comanda stesso tavolo",
+        "Arrivano altre portate",
+        "Aggiunta dopo comanda",
+        "Aggiunta ordine tavolo"
+      ]
+    },
+    {
+      "id": "MSL-69",
+      "sections": [
+        "cash"
+      ],
+      "q": "Come preparo e chiudo il conto del tavolo?",
+      "a": "In Cassa seleziona il tavolo e controlla piatti e totale. Tocca «Pagato» solo quando hai davvero incassato e dopo aver verificato il riepilogo. È una registrazione nel gestionale, non un addebito al cliente né uno scontrino fiscale.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Come faccio il conto",
+        "Dove vedo il totale del tavolo",
+        "Chiudere un tavolo in cassa",
+        "Incassare il tavolo",
+        "Cosa fa pagato",
+        "Ho ricevuto i soldi come registro",
+        "Segnare come pagato",
+        "Registrare incasso tavolo"
+      ]
+    },
+    {
+      "id": "MSL-70",
+      "sections": [
+        "history"
+      ],
+      "q": "Come scarico il CSV dello Storico?",
+      "a": "In Storico scegli il periodo e tocca «Scarica CSV» quando disponibile. Puoi poi aprire il file con un foglio di calcolo. Il CSV non è un backup dell’app né un documento fiscale.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Esporta storico",
+        "Scaricare incassi csv",
+        "Voglio il file dei conti",
+        "Salvare storico excel",
+        "Esportazzione cassa",
+        "Come apro csv storico"
+      ]
+    },
+    {
+      "id": "MSL-71",
+      "sections": [
+        "home"
+      ],
+      "q": "Posso usare un solo cellulare?",
+      "a": "Sì. Puoi passare tra Cameriere, Cucina e Cassa sul telefono del gestore. Altri telefoni o computer servono solo se vuoi postazioni separate.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Serve un secondo telefono",
+        "Faccio tutto dallo stesso telefono",
+        "Un telefono per tutto",
+        "Solo uno smartphone",
+        "Uso un unico cellulare",
+        "Posso lavorare su un solo celulare"
+      ]
+    },
+    {
+      "id": "MSL-72",
+      "sections": [
+        "settings"
+      ],
+      "q": "LOCAL ZERO si avvia da solo?",
+      "a": "Sul gestore apri LOCAL ZERO e guarda l’indicatore della rete. Non dare per scontato che sia collegato: se serve usa «Avvia Wi-Fi locale» o «Usa hotspot di sistema». Tieni attivo il telefono del gestore.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Local Zero parte da sola",
+        "Come si avvia local zero",
+        "Avvia wifi locale",
+        "Attivare rete del gestore",
+        "Local zerro automatico",
+        "Avvio locale automatico"
+      ]
+    },
+    {
+      "id": "MSL-73",
+      "sections": [
+        "settings"
+      ],
+      "q": "Come riconnetto una postazione già associata?",
+      "a": "Verifica che il gestore sia attivo e che la rete locale sia disponibile. Sul secondo dispositivo riconnettiti alla rete indicata e riapri la postazione. Non richiedere un nuovo invito finché quello esistente funziona.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Ricollegare il cameriere",
+        "Postazione scollegata",
+        "Cade connessione cucina",
+        "Riconnessione local zero",
+        "Ricollegare il cellullare",
+        "Ripristinare connessione postazione"
+      ]
+    },
+    {
+      "id": "MSL-74",
+      "sections": [
+        "settings"
+      ],
+      "q": "Come uso l’hotspot del gestore?",
+      "a": "In LOCAL ZERO scegli «Usa hotspot di sistema» e segui le indicazioni. Collega le altre postazioni all’hotspot mostrato, non alla rete Wi-Fi sbagliata. Non serve cambiare invito se la postazione è già associata.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Usare hotspot",
+        "Creare rete col telefono",
+        "Alternativa al wifi locale",
+        "Hot spot localzero",
+        "Usare il telefono come router",
+        "Hotspott gestore"
+      ]
+    },
+    {
+      "id": "MSL-75",
+      "sections": [
+        "studio"
+      ],
+      "q": "Come condivido il menù cliente sulla rete del locale?",
+      "a": "Sul gestore apri LOCAL ZERO e «Link menù cliente e campanello», poi indica il tavolo. Il link è per chi è collegato alla rete del locale: non pubblica il menù su Internet.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Link menu al tavolo",
+        "Menu digitale wifi clienti",
+        "Campanello sul telefono cliente",
+        "Condividere menu nella rete locale",
+        "Link menu e campanello",
+        "Come apro menu sulla rete"
+      ]
+    },
+    {
+      "id": "MSL-76",
+      "sections": [
+        "cash"
+      ],
+      "q": "Come segno la quota di una persona?",
+      "a": "Dopo «Dividi conto», seleziona la persona e premi «Paga Persona» per controllare i piatti. Dopo l’incasso premi «Segna pagato». Puoi riaprire la persona e annullare la conferma se devi correggerla.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Pagare una sola quota",
+        "Come segno una persona pagata",
+        "Paga persona cosa fa",
+        "Correggere quota pagata",
+        "Annullare conferma quota",
+        "Ho sbagliato la quota"
+      ]
+    },
+    {
+      "id": "MSL-77",
+      "sections": [
+        "waiter"
+      ],
+      "q": "Come distinguo ricezione e piatto pronto?",
+      "a": "Le conferme in «Consegne» indicano che una postazione ha ricevuto la comanda. Verde: ricevuta, arancione: in attesa, rosso: conferma mancante, grigio: nessuna comanda. Per sapere se un piatto è pronto, controlla lo stato della preparazione o le notifiche del Cameriere.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Spunte consegne",
+        "Cosa vuol dire spunta verde",
+        "Ricevuta significa pronta",
+        "Conferma cucina e piatto pronto",
+        "Colori consegne comande",
+        "Spunta arancione comanda"
+      ]
+    },
+    {
+      "id": "MSL-78",
+      "sections": [
+        "waiter"
+      ],
+      "q": "Come correggo una comanda prima di inviarla?",
+      "a": "Apri il riepilogo della comanda e correggi piatti o quantità prima di confermare. Se l’hai già inviata, avvisa subito la Cucina e controlla la comanda originale prima di mandarne un’altra.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Ho sbagliato un piatto",
+        "Come correggo piatto prima di inviare",
+        "Cambi idea prima di mandare ordine",
+        "Modifica quantità nella bozza",
+        "Correggere boza comanda",
+        "Piatto sbagliato nella comanda"
+      ]
+    },
+    {
+      "id": "MSL-79",
+      "sections": [
+        "home"
+      ],
+      "q": "Quanto tempo ci vuole per ricevere il codice dopo l’acquisto?",
+      "a": "La licenza è consegnata dopo la verifica dell’incasso. Controlla la casella indicata durante l’acquisto, anche in posta indesiderata. Se la licenza non arriva entro 48 ore, scrivi ad Aiuto Sam con il riferimento della ricevuta. Non fare un secondo acquisto per sbloccare il primo.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Tempi di consegna licenza",
+        "Quando arriva il codice dopo acquisto",
+        "Quanto aspetto per l'attivazione",
+        "Attesa licenza",
+        "Licenza entro 48 ore",
+        "Quanto ci mette il codcie"
+      ]
+    },
+    {
+      "id": "MSL-80",
+      "sections": [
+        "settings"
+      ],
+      "q": "Dove trovo il backup separato del Gestionale?",
+      "a": "Nella 1288 apri Archivio e sicurezza → Altre opzioni → Salva archivio gestionale. Segui quanto indica la schermata. Non confonderlo con «Salva backup» della schermata iniziale o con il CSV dello Storico.",
+      "offlineAllowed": true,
+      "aliases": [
+        "Salva archivio gestionale",
+        "Backup separato del gestionale",
+        "Dove esporto archivio gestionale",
+        "Esportare solo i dati del gestionale",
+        "Archivio gestionele"
       ]
     }
   ],
@@ -443,6 +1400,18 @@
       [
         "Dove trovo i risultati?",
         "Apri Storico, scegli anno, mese e giorno."
+      ],
+      [
+        "Se l’app non funziona",
+        "Non cancellare i dati e non disinstallare. Annota schermata, operazione e messaggio. In chat, usa «Scrivi una mail» quando AIUTO SAM non ha una risposta affidabile."
+      ],
+      [
+        "Avviso di sicurezza durante l’installazione",
+        "Se Android chiede solo il permesso per la fonte, controlla che il file venga dal sito ufficiale. Se indica un’app dannosa, un conflitto o un file non valido, fermati e usa l’assistenza."
+      ],
+      [
+        "Se hai già pagato ma il codice non arriva",
+        "Controlla la casella indicata durante l’acquisto e la posta indesiderata. Dopo 48 ore scrivi a mxsliveassistenza@gmail.com con il riferimento della ricevuta. Non pagare di nuovo e non inviare dati della carta."
       ]
     ],
     "waiter": [
@@ -465,6 +1434,10 @@
       [
         "Quali notifiche ricevo?",
         "Tocca Notifiche per vedere le chiamate dei clienti e i piatti pronti da servire. Apri Situazione tavoli per gestire le chiamate."
+      ],
+      [
+        "Se non vedi le comande",
+        "Controlla la postazione Cucina, la schermata Consegne e la rete locale del gestore. Non reinviare alla cieca."
       ]
     ],
     "kitchen": [
@@ -522,13 +1495,23 @@
       ],
       [
         "Come esporto?",
-        "Premi Scarica CSV. La conservazione dipende dalla modalità di archivio attiva: verifica lo stato del database nella Centrale."
+        "Premi «Scarica CSV» quando disponibile. Il file riepiloga i conti, ma non sostituisce un backup."
       ]
     ],
     "settings": [
       [
         "Dove modifico il locale?",
         "Apri Impostazioni dalla Home e controlla i campi prima di salvare."
+      ],
+      [
+        "Un backup non si apre",
+        "Non cancellare la copia precedente. Controlla che il ristorante sia lo stesso, che ci sia spazio e, per la copia protetta, che il PIN sia quello corretto."
+      ]
+    ],
+    "menu": [
+      [
+        "Se hai perso il menù",
+        "Controlla locale e ricerca in Menù. Non cancellare i dati: verifica prima la copia disponibile e, in caso di dubbio, scrivi ad Aiuto Sam."
       ]
     ]
   }
